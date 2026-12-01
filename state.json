@@ -1,5 +1,7 @@
 {
  "seen": [
+  "2026-12-01|BBRI|Matured|PT Bank Rakyat Indonesia (Persero) Tbk has fully repaid its Obligasi Berkelanjut",
+  "2026-12-01|BCAP|Affirmed|PEFINDO has affirmed its idBBB+ ratings for PT MNC Kapital Indonesia Tbk (BCAP o",
   "2026-11-30|BPDB|New Rating|PEFINDO has assigned its idAA- rating with stable outlook to PT Bank Pembangunan",
   "2026-11-30|BJBR|Affirmed|PT Bank Pembangunan Daerah Jawa Barat dan Banten Tbk (bank bjb)’s Shelf Registra",
   "2026-11-30|BBRI|Matured|PT Bank Rakyat Indonesia (Persero) Tbk has fully repaid its Surat Berharga Komer",
@@ -2997,10 +2999,8 @@
   "2021-12-23|OPPM|New Rating|PT Oki Pulp and Paper Mills rated \"idA+\" with stable outlook",
   "2021-12-22|BEXI||Indonesia Eximbank's maturing instrument affirmed at \"idAAA\"",
   "2021-12-22|MYOR||PT Mayora Indah Tbk maturing bond rated \"idAA\"",
-  "2021-12-22|REII||n/a",
-  "2021-12-22|WKTY||PEFINDO assigned its \"idBBB+(cg)\" rating for WKTY's Convertible Bond I/2019",
-  "2021-12-20|PPLN||PEFINDO affirms \"idAAA\" and \"idAAA(sy)\" ratings for Perusahaan Perseroan (Perser"
+  "2021-12-22|REII||n/a"
  ],
  "failures": 0,
- "last_success": "2026-12-01T11:09+07:00"
+ "last_success": "2026-12-02T06:02+07:00"
 }
