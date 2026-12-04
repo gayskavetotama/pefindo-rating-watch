@@ -1,5 +1,6 @@
 {
  "seen": [
+  "2026-12-04|BSAM|Affirmed|PEFINDO has affirmed its idAA+ financial strength rating with stable outlook to ",
   "2026-12-04|WOMF|Affirmed|PT Wahana Ottomitra Multiartha Tbk (WOM Finance)’s Shelf Registration Bond V Pha",
   "2026-12-04|WIKA|Downgraded|PEFINDO has lowered the ratings of PT Wijaya Karya (Persero) Tbk (WIKA)’s Shelf-",
   "2026-12-02|RNME|New Rating|PEFINDO has affirmed its idBBB+ rating with stable outlook to PT Rolas Nusantara",
@@ -2998,9 +2999,8 @@
   "2021-12-29|BSSB||Bank Sulselbar's proposed bond rated \"idA+\"",
   "2021-12-28|MBKV|Upgraded|PT Mitra Bisnis Keluarga Ventura rated idBBB+ with stable outlook",
   "2021-12-27|PNMP||PNM's maturing debt instruments rated \"idAA\"",
-  "2021-12-24|DNRK||n/a",
-  "2021-12-24|MEDC|Affirmed & Outlook Changed|PT Medco Energi Internasional Tbk's outlook revised to positive following acquis"
+  "2021-12-24|DNRK||n/a"
  ],
  "failures": 0,
- "last_success": "2026-12-04T17:13+07:00"
+ "last_success": "2026-12-05T02:24+07:00"
 }
