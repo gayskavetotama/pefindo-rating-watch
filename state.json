@@ -1,5 +1,10 @@
 {
  "seen": [
+  "2026-12-07|BEXI|Matured|Lembaga Pembiayaan Ekspor Indonesia (Indonesia Eximbank) has fully repaid its Ob",
+  "2026-12-07|LPPI|Affirmed|PT Lontar Papyrus Pulp & Paper Industry (LPPI)’s Shelf Registration Bond I Phase",
+  "2026-12-07|BIIF|Matured|PT Maybank Indonesia Finance has fully repaid its Obligasi Berkelanjutan IV Mayb",
+  "2026-12-07|SMII|Matured|PT Sarana Multi Infrastruktur (Persero) has fully repaid the following debts Obl",
+  "2026-12-07|TYRO|Affirmed|PT Tamaris Hidro (TYRO)’s Bond I Year 2022 Series B (rated idAAA(sf)) of IDR250 ",
   "2026-12-04|BWPT|Affirmed|PT Eagle High Plantations Tbk (BWPT)'s Shelf Registration Bond I Phase III Year ",
   "2026-12-04|BSAM|Affirmed|PEFINDO has affirmed its idAA+ financial strength rating with stable outlook to ",
   "2026-12-04|WOMF|Affirmed|PT Wahana Ottomitra Multiartha Tbk (WOM Finance)’s Shelf Registration Bond V Pha",
@@ -2994,13 +2999,8 @@
   "2022-01-07|BSDE||PT Bumi Serpong Damai Tbk's rated \"idAA-\" with stable outlook",
   "2022-01-07|FIFA||Rating for PT Federal International Finance's maturing Shelf Registered Bond aff",
   "2022-01-07|HRTA||PT Hartadinata Abadi Tbk's maturing MTN rated \"idA-(sy)\"",
-  "2022-01-05|BRID||PT Barata Indonesia (Persero) rated \"idBB-\" with \"Stable\" outlook",
-  "2022-01-05|PIND||PT Pindad (Persero)'s Medium Term Notes Year 2021 rated \"idBBB+\"",
-  "2021-12-30|BBKT|New Rating|Bank Kaltimtara rated \"idA\" with \"stable\" outlook",
-  "2021-12-29|BSSB||Bank Sulselbar's proposed bond rated \"idA+\"",
-  "2021-12-28|MBKV|Upgraded|PT Mitra Bisnis Keluarga Ventura rated idBBB+ with stable outlook",
-  "2021-12-27|PNMP||PNM's maturing debt instruments rated \"idAA\""
+  "2022-01-05|BRID||PT Barata Indonesia (Persero) rated \"idBB-\" with \"Stable\" outlook"
  ],
  "failures": 0,
- "last_success": "2026-12-07T14:56+07:00"
+ "last_success": "2026-12-08T04:44+07:00"
 }
