@@ -1,5 +1,11 @@
 {
  "seen": [
+  "2026-12-09|ADCP|Affirmed|PEFINDO has affirmed its idCCC ratings for PT Adhi Commuter Properti Tbk (ADCP) ",
+  "2026-12-09|INJH|Affirmed|PEFINDO has affirmed its idAAA rating for PT Aviasi Pariwisata Indonesia (Perser",
+  "2026-12-09|BUMI|Affirmed|PEFINDO has affirmed its idA+ ratings to PT Bumi Resources Tbk (BUMI) and its ou",
+  "2026-12-09|DSSA|Affirmed|PEFINDO has affirmed its idAA ratings for PT Dian Swastatika Sentosa Tbk (DSSA) ",
+  "2026-12-09|WOOD|Affirmed|PEFINDO has affirmed its idA- rating with stable outlook to PT Integra Indocabin",
+  "2026-12-09|BCAP|Affirmed|PT MNC Kapital Indonesia Tbk (BCAP)'s Shelf Registration (SR) Bond IV Phase I Ye",
   "2026-12-08|INKP|Matured|PT Indah Kiat Pulp & Paper Tbk has fully repaid the following debts Obligasi Ber",
   "2026-12-08|PALM|Affirmed|PT Provident Investasi Bersama Tbk (PALM)’s Shelf Registration Bond III Phase II",
   "2026-12-07|BEXI|Matured|Lembaga Pembiayaan Ekspor Indonesia (Indonesia Eximbank) has fully repaid its Ob",
@@ -2993,14 +2999,8 @@
   "2022-01-19|PJKI||PT Jaminan Kredit Indonesia (Jamkrindo) rated \"idAA+\" with stable outlook",
   "2022-01-14|ASTP||PT Asuransi Tri Pakarta rated \"idA-\" with a stable outlook",
   "2022-01-14|WOOD||PEFINDO affirms \"idA\" rating for maturing bond of PT Integra Indocabinet Tbk",
-  "2022-01-14|JPAS||Askrindo Syariah rated \"idA+\", outlook \"stable\"",
-  "2022-01-14|SMII||SMI maturing Sukuk rated \"idAAA\"",
-  "2022-01-13|SMFP||\"idAAA\" affirmed to PT Sarana Multigriya Finansial (Persero)'s maturing bond",
-  "2022-01-10|ADMF|Affirmed|PEFINDO affirms \"idAAA\" rating for Adira Finance",
-  "2022-01-10|PSAB||PT J Resources Asia Pasifik Tbk raised to \"idBBB+\", outlook revised to \"stable\"",
-  "2022-01-07|BSDE||PT Bumi Serpong Damai Tbk's rated \"idAA-\" with stable outlook",
-  "2022-01-07|FIFA||Rating for PT Federal International Finance's maturing Shelf Registered Bond aff"
+  "2022-01-14|JPAS||Askrindo Syariah rated \"idA+\", outlook \"stable\""
  ],
  "failures": 0,
- "last_success": "2026-12-09T11:42+07:00"
+ "last_success": "2026-12-10T01:49+07:00"
 }
