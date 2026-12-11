@@ -1,5 +1,9 @@
 {
  "seen": [
+  "2026-12-10|ADMF|Affirmed|PT Adira Dinamika Multi Finance Tbk (ADMF)’s following debt instruments will mat",
+  "2026-12-10|HIFI|Affirmed|PEFINDO has affirmed its idAA+ ratings with stable outlook to PT Hino Finance In",
+  "2026-12-10|OPPM|Affirmed|PEFINDO has affirmed its idA+ rating with stable outlook to PT OKI Pulp and Pape",
+  "2026-12-10|PNMP|Matured|PT Permodalan Nasional Madani has fully repaid its Obligasi Berkelanjutan IV PNM",
   "2026-12-09|ADCP|Affirmed|PEFINDO has affirmed its idCCC ratings for PT Adhi Commuter Properti Tbk (ADCP) ",
   "2026-12-09|INJH|Affirmed|PEFINDO has affirmed its idAAA rating for PT Aviasi Pariwisata Indonesia (Perser",
   "2026-12-09|BUMI|Affirmed|PEFINDO has affirmed its idA+ ratings to PT Bumi Resources Tbk (BUMI) and its ou",
@@ -2995,12 +2999,8 @@
   "2022-01-21|ABKD||Askrida rated \"idA\" with stable outlook",
   "2022-01-21|LPPI||PT Lontar Papyrus Pulp & Paper Industry's proposed Shelf Registered Bond rated \"",
   "2022-01-21|MEDC||n/a",
-  "2022-01-20|ATKP|New Rating|PLN Insurance rated \"idBBB+\" with stable outlook",
-  "2022-01-19|PJKI||PT Jaminan Kredit Indonesia (Jamkrindo) rated \"idAA+\" with stable outlook",
-  "2022-01-14|ASTP||PT Asuransi Tri Pakarta rated \"idA-\" with a stable outlook",
-  "2022-01-14|WOOD||PEFINDO affirms \"idA\" rating for maturing bond of PT Integra Indocabinet Tbk",
-  "2022-01-14|JPAS||Askrindo Syariah rated \"idA+\", outlook \"stable\""
+  "2022-01-20|ATKP|New Rating|PLN Insurance rated \"idBBB+\" with stable outlook"
  ],
  "failures": 0,
- "last_success": "2026-12-10T15:12+07:00"
+ "last_success": "2026-12-11T08:56+07:00"
 }
