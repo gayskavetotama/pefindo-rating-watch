@@ -1,5 +1,9 @@
 {
  "seen": [
+  "2026-12-17|MYOR|Affirmed|PT Mayora Indah Tbk (MYOR)’s Shelf Registration Bond II Phase II Year 2022 Serie",
+  "2026-12-17|MEDC|Affirmed|PT Medco Energi Internasional Tbk (MEDC)’s Shelf Registration Bond V Phase II Ye",
+  "2026-12-17|MEDP|Affirmed|PT Medco Power Indonesia (MEDP)’s Shelf Registration Sukuk Wakalah I Phase III Y",
+  "2026-12-17|DKIJ|New Rating|PEFINDO has assigned its idAA+ with stable outlook to Pemerintah Provinsi Daerah",
   "2026-12-17|WISL|Affirmed|PT Wahana Inti Selaras’s Shelf Registration Bond I Year 2026 Phase III Series A ",
   "2026-12-16|ENRG|Affirmed|PT Energi Mega Persada Tbk (ENRG)’s Shelf Registration Bond I Phase I Year 2025 ",
   "2026-12-16|PALM|Affirmed|PT Provident Investasi Bersama Tbk (PALM)’s Shelf Registration Bond II Phase II ",
@@ -2995,12 +2999,8 @@
   "2022-02-15|ADMF||Ratings of Adira Finance's maturing bond and sukuk are affirmed at \"idAAA\" and \"",
   "2022-02-15|TYRO|New Rating|\"idAAA(sf)\" final rating for PT Tamaris Hidro's proposed bond",
   "2022-02-14|ADCP|Affirmed|Rating \"idBBB\" to PT Adhi Commuter Properti with negative outlook",
-  "2022-02-14|BMRI|Affirmed|Bank Mandiri's rating affirmed at idAAA",
-  "2022-02-14|OTMA||PT Oto Multiartha rating affirmed at \"idAA+\"",
-  "2022-02-14|PLTM|Affirmed|PT Polytama Propindo rated at \"idBBB+\"",
-  "2022-02-11|IMFI||Indomobil Finance rated \"idA\" with stable outlook",
-  "2022-02-11|SANF|Upgraded|PT Surya Artha Nusantara Finance's rating raised to \"idAA\""
+  "2022-02-14|BMRI|Affirmed|Bank Mandiri's rating affirmed at idAAA"
  ],
  "failures": 0,
- "last_success": "2026-12-17T14:07+07:00"
+ "last_success": "2026-12-17T21:16+07:00"
 }
