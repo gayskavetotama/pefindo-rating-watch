@@ -1,5 +1,9 @@
 {
  "seen": [
+  "2026-12-21|ADCP|Affirmed|PEFINDO has affirmed its idCCC ratings for PT Adhi Commuter Properti Tbk (ADCP) ",
+  "2026-12-21|BVIC|Affirmed|PT Bank Victoria International Tbk (BVIC)’s Shelf Registration Subordinated Bond",
+  "2026-12-21|PTHK|Affirmed|PT Hutama Karya (Persero) has fully repaid its Obligasi Berkelanjutan I Hutama K",
+  "2026-12-21|WIKA|Downgraded|PEFINDO has lowered the rating of PT Wijaya Karya (Persero) Tbk (WIKA)’s Shelf-R",
   "2026-12-18|BOLD|Affirmed|PEFINDO has affirmed the rating for PT Bukit Makmur Mandiri Utama (BOLD) at idB ",
   "2026-12-18|FORE|New Rating|PEFINDO has assigned its idA rating with stable outlook to PT Fore Kopi Indonesi",
   "2026-12-17|MYOR|Affirmed|PT Mayora Indah Tbk (MYOR)’s Shelf Registration Bond II Phase II Year 2022 Serie",
@@ -2995,12 +2999,8 @@
   "2022-02-25|MEDC||Rating for PT Medco Energi Internasional Tbk's maturing bond affirmed at \"idA+\"",
   "2022-02-24|GGRP|New Rating|PT Gunung Raja Paksi Tbk rated \"idA-\" with stable outlook",
   "2022-02-22|BEXI||Indonesia Eximbank's maturing instruments affirmed at \"idAAA\"",
-  "2022-02-22|TRIM||n/a",
-  "2022-02-21|WSTR||PT Waskita Toll Road rating affirmed at \"idBBB-\", outlook revised to negative",
-  "2022-02-18|PRNS||\"idBBB-\" rating for Perumnas' maturing MTNs",
-  "2022-02-15|ADMF||Ratings of Adira Finance's maturing bond and sukuk are affirmed at \"idAAA\" and \"",
-  "2022-02-15|TYRO|New Rating|\"idAAA(sf)\" final rating for PT Tamaris Hidro's proposed bond"
+  "2022-02-22|TRIM||n/a"
  ],
  "failures": 0,
- "last_success": "2026-12-21T14:07+07:00"
+ "last_success": "2026-12-22T00:08+07:00"
 }
