@@ -1,5 +1,6 @@
 {
  "seen": [
+  "2026-12-30|PNMP|Affirmed|PT Permodalan Nasional Madani (Persero)’s following debt instruments will mature",
   "2026-12-29|AGRS|New Rating|PEFINDO has assigned its idAAA rating with stable outlook to PT Bank IBK Indones",
   "2026-12-28|BOLD|Matured|PT Bukit Makmur Mandiri Utama has fully repaid its Obligasi I Bukit Makmur Mandi",
   "2026-12-28|PPLN|Affirmed|PEFINDO has affirmed its idAAA rating with stable outlook to PT Perusahaan Listr",
@@ -2998,9 +2999,8 @@
   "2022-03-07|AGRO|Affirmed|PT Bank Raya Indonesia Tbk rated \"idAA\"",
   "2022-03-07|BSMT|Affirmed|Bank Sumut rated \"idA\" with stable outlook",
   "2022-03-07|FIFA|Affirmed|Federal International Finance rated \"idAAA\" with stable outlook",
-  "2022-03-07|MDKA||PT Merdeka Copper Gold Tbk and its proposed Shelf Registered Bond III rated at \"",
-  "2022-03-07|SANF|Affirmed|PT Surya Artha Nusantara Finance's rating affirmed at \"idAA\""
+  "2022-03-07|MDKA||PT Merdeka Copper Gold Tbk and its proposed Shelf Registered Bond III rated at \""
  ],
  "failures": 0,
- "last_success": "2026-12-30T10:42+07:00"
+ "last_success": "2026-12-30T18:45+07:00"
 }
