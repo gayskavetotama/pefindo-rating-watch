@@ -1,5 +1,7 @@
 {
  "seen": [
+  "2026-12-31|INKP|Affirmed|PT Indah Kiat Pulp & Paper Tbk (INKP)’s following debt instruments will mature o",
+  "2026-12-23|ADCP|Matured|PT Adhi Commuter Properti Tbk has fully repaid its Obligasi III Adhi Commuter Pr",
   "2026-12-22|BPPP|New Rating|PEFINDO has assigned its idA rating with stable outlook for PT Bank Pembangunan ",
   "2026-12-30|PNMP|Affirmed|PT Permodalan Nasional Madani (Persero)’s following debt instruments will mature",
   "2026-12-29|AGRS|New Rating|PEFINDO has assigned its idAAA rating with stable outlook to PT Bank IBK Indones",
@@ -2997,10 +2999,8 @@
   "2022-03-08|SRBL|New Rating|PT Sumber Rejeki Berkah Lautan Indonesia rated \"idBBB-\" with stable outlook",
   "2022-03-07|ADCP|Affirmed|Rating \"idBBB\" to PT Adhi Commuter Properti Tbk with negative outlook",
   "2022-03-07|ASDF|Affirmed|PT Astra Sedaya Finance rated \"idAAA\"",
-  "2022-03-07|AGRO|Affirmed|PT Bank Raya Indonesia Tbk rated \"idAA\"",
-  "2022-03-07|BSMT|Affirmed|Bank Sumut rated \"idA\" with stable outlook",
-  "2022-03-07|FIFA|Affirmed|Federal International Finance rated \"idAAA\" with stable outlook"
+  "2022-03-07|AGRO|Affirmed|PT Bank Raya Indonesia Tbk rated \"idAA\""
  ],
  "failures": 0,
- "last_success": "2026-12-31T14:53+07:00"
+ "last_success": "2026-12-31T23:17+07:00"
 }
